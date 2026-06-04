@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMA IMPRESIONES - Realiza tu pedido online</title>
+    <meta name="description" content="Calcula el precio de tus fotocopias, impresiones y cartillas online de forma automática y envía tu pedido por WhatsApp rápidamente.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header / Navegación -->
+    <header class="header">
+        <div class="container header-container">
+
+            <nav class="nav" id="nav-menu">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#cotizador" class="nav-link">Calculadora</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <a href="#cotizador" class="btn btn-primary nav-btn" id="btn-nav-order">
+                <span>Pedir Ahora</span>
+                <i data-lucide="arrow-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge fade-in">
+                    <i data-lucide="sparkles"></i>
+                    <span>Servicio Rápido & Profesional</span>
+                </div>
+                <h1 class="hero-title fade-in">Fotocopias e Impresiones de Calidad</h1>
+                <p class="hero-description fade-in">
+                    Realiza tu pedido online de forma rápida y sencilla. Calcula el precio automáticamente y envía tu pedido por WhatsApp.
+                </p>
+                <div class="hero-actions fade-in">
+                    <a href="#cotizador" class="btn btn-accent btn-lg" id="btn-hero-order">
+                        <span>Realizar Pedido</span>
+                        <i data-lucide="calculator"></i>
+                    </a>
+                    <a href="#servicios" class="btn btn-secondary btn-lg" id="btn-hero-more">
+                        <span>Ver Servicios</span>
+                    </a>
+                </div>
+                <div class="hero-stats fade-in">
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Garantizado</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">WhatsApp</span>
+                        <span class="stat-label">Pedido Online</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">Ahorro</span>
+                        <span class="stat-label">Precios por Mayor</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container fade-in">
+                <div class="hero-logo-display">
+                    <img src="LMA IMPRESIONES.png" alt="LMA Impresiones" class="hero-logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">¿Qué ofrecemos?</span>
+                <h2 class="section-title">Nuestros Servicios Profesionales</h2>
+                <p class="section-description">Contamos con equipamiento de última generación para garantizar la máxima nitidez y fidelidad de color en tus proyectos.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper blue">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <h3>Fotocopias B&N</h3>
+                    <p>Copias nítidas con papel de alta blancura. Ideal para documentos escolares, universitarios y corporativos a precio económico.</p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper orange">
+                        <i data-lucide="files"></i>
+                    </div>
+                    <h3>Fotocopias Color</h3>
+                    <p>Impresiones a color vibrantes y fieles al original. Excelente para presentaciones, flyers y materiales didácticos.</p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper blue">
+                        <i data-lucide="printer"></i>
+                    </div>
+                    <h3>Impresiones B&N</h3>
+                    <p>Envía tus documentos digitales en formato PDF o Word y recíbelos impresos con calidad láser.</p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper orange">
+                        <i data-lucide="image"></i>
+                    </div>
+                    <h3>Impresiones Color</h3>
+                    <p>Impresiones de alta resolución en tintas de color premium, perfectas para imágenes y portadas.</p>
+                </div>
+                <!-- Servicio 5 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper blue">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>Cartillas / Apuntes</h3>
+                    <p>Armamos tus apuntes, cuadernillos y material de estudio completo con la mejor organización y rapidez.</p>
+                </div>
+                <!-- Servicio 6 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper orange">
+                        <i data-lucide="layers"></i>
+                    </div>
+                    <h3>Encuadernados</h3>
+                    <p>Terminaciones profesionales con espiralado de plástico resistente, tapas de PVC transparente y contratapas color.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cotizador / Calculadora y Carrito -->
+    <section id="cotizador" class="cotizador">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Cotiza y Compra</span>
+                <h2 class="section-title">Calculadora de Pedidos Online</h2>
+                <p class="section-description">Elige un servicio, calcula los costos en tiempo real y agrégalo a tu resumen para enviarlo por WhatsApp.</p>
+            </div>
+
+            <div class="cotizador-layout">
+                <!-- Columna Izquierda: Calculadoras -->
+                <div class="calc-column">
+                    <!-- Tabs del selector de calculadora -->
+                    <div class="tabs-container">
+                        <button class="tab-btn active" id="tab-fotocopias" onclick="switchTab('fotocopias')">
+                            <i data-lucide="copy"></i>
+                            <span>Fotocopias / Impresiones</span>
+                        </button>
+                        <button class="tab-btn" id="tab-cartillas" onclick="switchTab('cartillas')">
+                            <i data-lucide="book-open"></i>
+                            <span>Cartillas / Apuntes</span>
+                        </button>
+                    </div>
+
+                    <!-- Calculadora 1: Fotocopias -->
+                    <div class="calc-card" id="calc-content-fotocopias">
+                        <div class="calc-card-header">
+                            <h3>Calculadora de Fotocopias / Impresiones</h3>
+                            <p>Cotiza hojas sueltas. El precio unitario disminuye por volumen.</p>
+                        </div>
+                        <form id="form-fotocopias" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <label for="foto-tipo">Tipo de Impresión</label>
+                                <div class="select-wrapper">
+                                    <select id="foto-tipo" onchange="calculatePhotocopies()">
+                                        <option value="bn" selected>Fotocopia Blanco y Negro</option>
+                                        <option value="color">Fotocopia Color</option>
+                                    </select>
+                                    <i data-lucide="chevron-down" class="select-arrow"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="foto-cantidad">Cantidad de hojas</label>
+                                <div class="input-number-wrapper">
+                                    <button type="button" class="btn-num-dec" onclick="stepNumberInput('foto-cantidad', -1, calculatePhotocopies)">-</button>
+                                    <input type="number" id="foto-cantidad" min="1" value="10" oninput="calculatePhotocopies()">
+                                    <button type="button" class="btn-num-inc" onclick="stepNumberInput('foto-cantidad', 1, calculatePhotocopies)">+</button>
+                                </div>
+                            </div>
+
+                            <!-- Características personalizadas (Tamaño, Papel, Faz) -->
+                            <div class="form-grid-3">
+                                <div class="form-group">
+                                    <label for="foto-tamanio">Tamaño</label>
+                                    <div class="select-wrapper">
+                                        <select id="foto-tamanio" onchange="calculatePhotocopies()">
+                                            <option value="a4" selected>A4 (Estándar)</option>
+                                            <option value="carta">Carta</option>
+                                            <option value="oficio">Oficio (+ $30/hoja)</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="foto-papel">Tipo de Papel</label>
+                                    <div class="select-wrapper">
+                                        <select id="foto-papel" onchange="calculatePhotocopies()">
+                                            <option value="obra75" selected>Obra 75g</option>
+                                            <option value="obra90">Obra 90g (+ $20/hoja)</option>
+                                            <option value="ilustracion150">Ilustración 150g (+ $100/hoja)</option>
+                                            <option value="papel120">Papel 120g</option>
+                                            <option value="papel180">Papel 180g</option>
+                                            <option value="fotografico">Fotográfico</option>
+                                            <option value="adhesivo180">Adhesivo 180g</option>
+                                            <option value="opalina200">Opalina 200g</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="foto-faz">Impresión</label>
+                                    <div class="select-wrapper">
+                                        <select id="foto-faz" onchange="calculatePhotocopies()">
+                                            <option value="simple" selected>Simple Faz</option>
+                                            <option value="doble">Doble Faz</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Carga de Archivos -->
+                            <div class="form-group">
+                                <label>Subir Documento (Opcional)</label>
+                                <div class="file-dropzone" id="foto-dropzone" onclick="document.getElementById('foto-file-input').click()">
+                                    <input type="file" id="foto-file-input" style="display: none;" onchange="handleFileSelect('foto')">
+                                    <i data-lucide="upload-cloud" class="upload-icon"></i>
+                                    <p class="dropzone-text" id="foto-dropzone-text">Arrastra tu archivo aquí o haz clic para buscar</p>
+                                    <span class="dropzone-subtext">Formatos permitidos: PDF, Word, JPG, PNG (máx. 25MB)</span>
+                                </div>
+                                <div class="selected-file-badge d-none" id="foto-file-badge">
+                                    <i data-lucide="file" class="file-icon"></i>
+                                    <span class="file-name" id="foto-file-name">archivo.pdf</span>
+                                    <button type="button" class="btn-clear-file" onclick="clearSelectedFile('foto', event)">
+                                        <i data-lucide="x"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Tabla de Precios Flotante / Referencia -->
+                            <div class="price-reference">
+                                <h4>Tarifas de Fotocopias (c/u)</h4>
+                                <div class="price-tables-flex">
+                                    <div class="price-table-col mini-bn active-price-col" id="ref-col-bn">
+                                        <h5>Blanco y Negro</h5>
+                                        <ul>
+                                            <li class="active-tier" style="justify-content: center; font-size: 1.15rem; font-weight: 800; padding: 6px 0;"><span>$200 c/u</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price-table-col mini-color" id="ref-col-color">
+                                        <h5>Color</h5>
+                                        <ul>
+                                            <li class="active-tier" style="justify-content: center; font-size: 1.15rem; font-weight: 800; padding: 6px 0;"><span>$400 c/u</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Resultado dinámico de la cotización actual -->
+                            <div class="live-result-card">
+                                <div class="live-result-info">
+                                    <div class="info-block">
+                                        <span class="lbl">Cantidad</span>
+                                        <span class="val" id="lbl-foto-cant">10 hojas</span>
+                                    </div>
+                                    <div class="info-block">
+                                        <span class="lbl">Precio Unitario</span>
+                                        <span class="val accent-text" id="lbl-foto-unit">$50.00</span>
+                                    </div>
+                                </div>
+                                <div class="live-result-total">
+                                    <span class="lbl">Subtotal Estimado</span>
+                                    <span class="val" id="lbl-foto-total">$500.00</span>
+                                </div>
+                                <button type="button" class="btn btn-accent btn-block" onclick="addPhotocopiesToCart()">
+                                    <i data-lucide="plus-circle"></i>
+                                    <span>Agregar al Pedido</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Calculadora 2: Cartillas -->
+                    <div class="calc-card d-none" id="calc-content-cartillas">
+                        <div class="calc-card-header">
+                            <h3>Calculadora de Cartillas / Apuntes</h3>
+                            <p>Cotiza cuadernillos y apuntes encuadernados por unidad.</p>
+                        </div>
+                        <form id="form-cartillas" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <label for="cartilla-tipo">Tipo de Impresión</label>
+                                <div class="select-wrapper">
+                                    <select id="cartilla-tipo" onchange="calculateCartillas()">
+                                        <option value="bn" selected>Blanco y Negro ($200/pág | 10+ copias: $100/pág)</option>
+                                        <option value="color">Color ($400/pág | 10+ copias: $200/pág)</option>
+                                    </select>
+                                    <i data-lucide="chevron-down" class="select-arrow"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label for="cartilla-paginas">Páginas por Cartilla</label>
+                                    <div class="input-number-wrapper">
+                                        <button type="button" class="btn-num-dec" onclick="stepNumberInput('cartilla-paginas', -1, calculateCartillas)">-</button>
+                                        <input type="number" id="cartilla-paginas" min="1" value="50" oninput="calculateCartillas()">
+                                        <button type="button" class="btn-num-inc" onclick="stepNumberInput('cartilla-paginas', 1, calculateCartillas)">+</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="cartilla-copias">Cantidad de Copias</label>
+                                    <div class="input-number-wrapper">
+                                        <button type="button" class="btn-num-dec" onclick="stepNumberInput('cartilla-copias', -1, calculateCartillas)">-</button>
+                                        <input type="number" id="cartilla-copias" min="1" value="1" oninput="calculateCartillas()">
+                                        <button type="button" class="btn-num-inc" onclick="stepNumberInput('cartilla-copias', 1, calculateCartillas)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Características personalizadas (Tamaño, Papel, Acabado) -->
+                            <div class="form-grid-3">
+                                <div class="form-group">
+                                    <label for="cartilla-tamanio">Tamaño</label>
+                                    <div class="select-wrapper">
+                                        <select id="cartilla-tamanio" onchange="calculateCartillas()">
+                                            <option value="a4" selected>A4 (Estándar)</option>
+                                            <option value="carta">Carta</option>
+                                            <option value="oficio">Oficio (+ $30/pág)</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cartilla-papel">Tipo de Papel</label>
+                                    <div class="select-wrapper">
+                                        <select id="cartilla-papel" onchange="calculateCartillas()">
+                                            <option value="obra75" selected>Obra 75g</option>
+                                            <option value="obra90">Obra 90g (+ $20/pág)</option>
+                                            <option value="ilustracion150">Ilustración 150g (+ $100/pág)</option>
+                                            <option value="papel120">Papel 120g</option>
+                                            <option value="papel180">Papel 180g</option>
+                                            <option value="fotografico">Fotográfico</option>
+                                            <option value="adhesivo180">Adhesivo 180g</option>
+                                            <option value="opalina200">Opalina 200g</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cartilla-encuadernacion">Acabado</label>
+                                    <div class="select-wrapper">
+                                        <select id="cartilla-encuadernacion" onchange="calculateCartillas()">
+                                            <option value="espiral" selected>Espiral Plástico</option>
+                                            <option value="espiral-metalico">Espiral Metálico (+ $150/copia)</option>
+                                            <option value="sin-encuadernar">Sin Encuadernar</option>
+                                        </select>
+                                        <i data-lucide="chevron-down" class="select-arrow"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Carga de Archivos -->
+                            <div class="form-group">
+                                <label>Subir Documento (Opcional)</label>
+                                <div class="file-dropzone" id="cartilla-dropzone" onclick="document.getElementById('cartilla-file-input').click()">
+                                    <input type="file" id="cartilla-file-input" style="display: none;" onchange="handleFileSelect('cartilla')">
+                                    <i data-lucide="upload-cloud" class="upload-icon"></i>
+                                    <p class="dropzone-text" id="cartilla-dropzone-text">Arrastra tu archivo aquí o haz clic para buscar</p>
+                                    <span class="dropzone-subtext">Formatos permitidos: PDF, Word, JPG, PNG (máx. 25MB)</span>
+                                </div>
+                                <div class="selected-file-badge d-none" id="cartilla-file-badge">
+                                    <i data-lucide="file" class="file-icon"></i>
+                                    <span class="file-name" id="cartilla-file-name">archivo.pdf</span>
+                                    <button type="button" class="btn-clear-file" onclick="clearSelectedFile('cartilla', event)">
+                                        <i data-lucide="x"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Tabla de Precios Flotante / Referencia Cartillas -->
+                            <div class="price-reference">
+                                <h4>Tarifas de Cartillas (por pág.)</h4>
+                                <div class="price-tables-flex">
+                                    <div class="price-table-col mini-bn" id="ref-cart-bn">
+                                        <h5>Blanco y Negro</h5>
+                                        <ul>
+                                            <li id="cart-bn-tier1">1 a 9 copias: <span>$200</span></li>
+                                            <li id="cart-bn-tier2">10 o más copias: <span>$100</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price-table-col mini-color" id="ref-cart-color">
+                                        <h5>Color</h5>
+                                        <ul>
+                                            <li id="cart-color-tier1">1 a 9 copias: <span>$400</span></li>
+                                            <li id="cart-color-tier2">10 o más copias: <span>$200</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Resultado dinámico de la cotización actual -->
+                            <div class="live-result-card">
+                                <div class="live-result-info">
+                                    <div class="info-block">
+                                        <span class="lbl">Tipo</span>
+                                        <span class="val" id="lbl-cartilla-tipo-txt">Blanco y Negro</span>
+                                    </div>
+                                    <div class="info-block">
+                                        <span class="lbl">Cómputo</span>
+                                        <span class="val accent-text" id="lbl-cartilla-formula">50 págs × 1 copia</span>
+                                    </div>
+                                </div>
+                                <div class="live-result-total">
+                                    <span class="lbl">Subtotal Estimado</span>
+                                    <span class="val" id="lbl-cartilla-total">$2,000.00</span>
+                                </div>
+                                <button type="button" class="btn btn-accent btn-block" onclick="addCartillasToCart()">
+                                    <i data-lucide="plus-circle"></i>
+                                    <span>Agregar al Pedido</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Carrito de Pedido -->
+                <div class="summary-column" id="order-summary-section">
+                    <div class="summary-card">
+                        <div class="summary-card-header">
+                            <div class="summary-title-wrapper">
+                                <i data-lucide="shopping-cart"></i>
+                                <h3>Resumen del Pedido</h3>
+                            </div>
+                            <span class="cart-count-badge" id="cart-count">0 items</span>
+                        </div>
+                        
+                        <div class="summary-card-body">
+                            <!-- Lista de items agregados -->
+                            <div class="cart-items" id="cart-items-container">
+                                <!-- Vista cuando el carrito está vacío -->
+                                <div class="cart-empty-state" id="cart-empty-message">
+                                    <i data-lucide="shopping-bag" class="empty-icon"></i>
+                                    <p>Tu resumen de pedido está vacío.</p>
+                                    <span>Usa las calculadoras de la izquierda para cotizar y añadir servicios aquí.</span>
+                                </div>
+                            </div>
+
+                            <hr class="summary-divider">
+
+                            <!-- Sección de totales -->
+                            <div class="summary-totals">
+                                <div class="total-row">
+                                    <span>Subtotal</span>
+                                    <span id="summary-subtotal">$0.00</span>
+                                </div>
+                                <div class="total-row main-total">
+                                    <span>Total a Pagar</span>
+                                    <span class="grand-total-text" id="summary-total">$0.00</span>
+                                </div>
+                            </div>
+
+                            <!-- Envío por WhatsApp -->
+                            <div class="whatsapp-box">
+                                <button class="btn btn-success btn-block btn-lg" id="btn-send-whatsapp" onclick="sendOrderWhatsApp()">
+                                    <i data-lucide="message-circle"></i>
+                                    <span>Enviar Pedido por WhatsApp</span>
+                                </button>
+                                <p class="whatsapp-note">
+                                    <i data-lucide="shield-check"></i>
+                                    Se abrirá WhatsApp para enviar tu pedido a nuestro número oficial.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información adicional / Horarios e Información -->
+    <section id="contacto" class="info-section">
+        <div class="container info-container">
+            <div class="info-grid">
+                <!-- Tarjeta Horarios -->
+                <div class="info-block-card">
+                    <div class="info-card-icon-circle">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3>Horarios de Atención</h3>
+                    <div class="info-details">
+                        <div class="info-detail-row">
+                            <span class="days">Lunes a Viernes</span>
+                            <span class="hours">08:00 a 20:00</span>
+                        </div>
+                        <div class="info-detail-row">
+                            <span class="days">Sábados</span>
+                            <span class="hours">08:00 a 13:00</span>
+                        </div>
+                        <div class="info-detail-row">
+                            <span class="days">Domingos y Feriados</span>
+                            <span class="hours text-muted">Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Ubicación / Contacto -->
+                <div class="info-block-card">
+                    <div class="info-card-icon-circle">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <h3>Contacto Directo</h3>
+                    <div class="info-details">
+                        <div class="info-detail-row align-start">
+                            <i data-lucide="message-circle" class="detail-icon icon-green"></i>
+                            <div>
+                                <span class="lbl-contact">WhatsApp de Pedidos</span>
+                                <span class="val-contact"><a href="https://wa.me/5493856182485" target="_blank" rel="noopener">+54 9 3856 18-2485</a></span>
+                            </div>
+                        </div>
+                        <div class="info-detail-row align-start">
+                            <i data-lucide="mail" class="detail-icon icon-blue"></i>
+                            <div>
+                                <span class="lbl-contact">Correo Electrónico</span>
+                                <span class="val-contact">contacto@centrodecopiado.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Características -->
+                <div class="info-block-card">
+                    <div class="info-card-icon-circle">
+                        <i data-lucide="clipboard-list"></i>
+                    </div>
+                    <h3>¿Cómo Funciona?</h3>
+                    <ul class="steps-list">
+                        <li>
+                            <span class="step-num-badge">1</span>
+                            <span>Calcula tu cotización con las herramientas del sitio.</span>
+                        </li>
+                        <li>
+                            <span class="step-num-badge">2</span>
+                            <span>Envía el pedido consolidado a nuestro WhatsApp.</span>
+                        </li>
+                        <li>
+                            <span class="step-num-badge">3</span>
+                            <span>¡Retira tu pedido listo directamente por nuestro local!</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <a href="#" class="logo">
+                    <img src="LMA IMPRESIONES.png" alt="LMA Impresiones" class="logo-img logo-img-footer">
+                </a>
+                <p class="footer-tagline">Soluciones rápidas en impresión, fotocopiado y encuadernaciones.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="https://wa.me/5493856182485" aria-label="WhatsApp" target="_blank" rel="noopener"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2026 LMA IMPRESIONES - Todos los derechos reservados</p>
+                <p class="creator-tag">Diseñado con excelencia profesional</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for adding items -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
